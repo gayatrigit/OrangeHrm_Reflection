@@ -15,7 +15,7 @@ import io.restassured.response.Response;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
-public class EmployeeLifecycleTest extends BaseTest {
+public class EmployeeTest extends BaseTest {
 
     @Test
     public void employeeLifecycleTest() throws Exception {
