@@ -70,7 +70,7 @@ Right Click testng.xml
 → TestNG Suite
 
 Videos:
-test-output/videos/
+test-output/TestRunVideo
 
 Dependencies
 Dependency	Purpose
